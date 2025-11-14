@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="mkGrad" x1="0" x2="1">
+      <stop offset="0%" stop-color="#f7efe6"/>
+      <stop offset="100%" stop-color="#b08968"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="90" fill="url(#mkGrad)"/>
+
+  <!-- M (vector path) -->
+  <path d="M50 135 V65 L75 110 L100 65 V135" 
+        fill="none" stroke="#3c2f2f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- K (vector path) -->
+  <path d="M130 65 V135" 
+        fill="none" stroke="#3c2f2f" stroke-width="12" stroke-linecap="round"/>
+  <path d="M130 100 L165 65" 
+        fill="none" stroke="#3c2f2f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M130 100 L165 135" 
+        fill="none" stroke="#3c2f2f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

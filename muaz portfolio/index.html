@@ -1,0 +1,173 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muaz Khan — Portfolio</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+
+    <style>
+
+        :root {
+            --primary: #19a646;
+            --secondary: #a47148;
+            --light: #f3eee7;
+            --dark: #3c2f2f;
+            --accent: #d6c0a8;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            background: var(--light);
+            color: var(--dark);
+        }
+
+        header {
+            background: var(--primary);
+            padding: 28px 0;
+            text-align: center;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        header h1 {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.8rem;
+            color: white;
+            letter-spacing: 1px;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: var(--accent);
+            margin: 0 16px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: opacity 0.2s;
+        }
+
+        nav a:hover {
+            opacity: 0.75;
+        }
+
+        section {
+            width: 90%;
+            max-width: 900px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 3px 14px rgba(0, 0, 0, 0.08);
+        }
+
+        h2 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--primary);
+            margin-top: 0;
+            font-size: 1.8rem;
+        }
+
+        ul, ol {
+            padding-left: 22px;
+        }
+
+        img {
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        figcaption {
+            margin-top: 6px;
+            color: var(--secondary);
+            font-size: 0.95rem;
+        }
+
+        a {
+            color: var(--secondary);
+            text-decoration: underline;
+            transition: 0.2s;
+        }
+/* hover if stays here */
+        a:hover {
+            color: var(--primary);
+        }
+/* media query for responsiveness */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+            h2 {
+                font-size: 1.4rem;
+            }
+            section {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>MUAZ KHAN</h1>
+        <nav>
+    <a href="about.html">About</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="Contact.html">Contact</a>
+</nav>
+
+    </header>
+
+    
+
+    <section id="About">
+        <h2>About Me</h2>
+        <div style="display:flex; gap:24px; align-items:flex-start; flex-wrap:nowrap; padding:15px; background:#f8fcff; border:1px solid #d9e9f5; border-radius:12px; box-shadow:0 2px 8px rgba(0,0,0,0.05);">
+
+            <img src="WhatsApp Image 2025-11-14 at 23.32.14_2ad18b28.jpg" alt="Your Photo" width="160" height="160" style="border-radius:50%; object-fit:cover; background:#e0e0e0; border:4px solid var(--accent); flex-shrink:0;" />
+
+            <p style="font-size:1.05rem; line-height:1.55;">I'm <strong>Muaz Khan</strong>, 22 years old. I'm into chess, anime, and movies. I like building small tech projects and learning how things work.</p>
+        </div>
+    </section>
+
+    <section id="Education">
+        <h2>Education</h2>
+        <p>I completed my schooling at <strong>Good Samaritan School, Jasola</strong>. I am currently pursuing a <strong>B.Tech in Computer Science and Engineering</strong> at <strong>Delhi Technological University (formerly DCE), Delhi</strong>.</p>
+    </section>
+
+    <section id="Skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>C (Basics)</li>
+            <li>HTML (Basics)</li>
+            <li>CSS (Basics)</li>
+            <li>Python - (intermediate)</li>
+        </ul>
+    </section>
+
+    <section id="Projects">
+        <h2>Projects</h2>
+        <ol>
+        
+
+            <li>Basic Calculator in C — CLI based calculator supporting +, -, *, /</li>
+            <li>Personal Bio Page — Simple HTML/CSS page with sections and styling</li>
+        </ol>
+    </section>
+
+    <section id="Contact">
+        <h2>Contact Details</h2>
+        <p><strong>Mobile:</strong> +91 97170 87078</p>
+        <p><strong>Personal Email:</strong> muazkhan142003@gmail.com</p>
+        <p><strong>College Email:</strong> muaz_cse_25a04020@dtu.ac.in</p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/lord-raphael/">My Linkedin</a></p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/Lord-Raphael">My Github</a></p>
+    </section>
+</body>
+</html>
